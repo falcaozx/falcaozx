@@ -10,19 +10,19 @@ Nos meus projetos, gosto de acompanhar o caminho inteiro, da primeira tela à pu
 
 ### RIGEdu
 
-Protótipo web de gestão educacional.
+Protótipo de um portal para a rede pública de ensino. Reúne painéis para gestores, secretarias, professores, estudantes e responsáveis, com informações e ações próprias de cada perfil. Usa dados demonstrativos para explorar fluxos de matrícula, transferência e acompanhamento escolar, além da consulta de indicadores em um mapa de Sergipe.
 
 [Ver demo](https://rigedu-icon-fix.vercel.app/)
 
 ### Aracaju Vibes
 
-Projeto em equipe que reúne atrações e eventos de Aracaju e Sergipe em um guia com mapa interativo.
+Guia turístico de Aracaju e Sergipe desenvolvido em equipe. Permite buscar praias, restaurantes, atrações e eventos, localizar os pontos no mapa e salvar favoritos para montar um roteiro. A interface responsiva foi construída com React e TypeScript, com Leaflet para o mapa interativo.
 
 [Ver demo](https://projeto-squad-27-aracaju-vibes.vercel.app/) · [Ver código](https://github.com/falcaozx/Projeto-Squad-27---Aracaju-Vibes)
 
 ### Supermarket by Lucas Mota Fortes
 
-Protótipo interativo de supermercado inteligente para planejar compras.
+Protótipo mobile-first que ajuda a planejar o trajeto e controlar gastos no supermercado. A lista é organizada por corredores, e o mapa sugere um percurso pela loja. Durante a compra simulada, o carrinho acompanha o orçamento e sugere substituições. O protótipo também demonstra como duas pessoas podem dividir a lista para comprar juntas.
 
 ## Tecnologias
 
