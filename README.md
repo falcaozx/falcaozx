@@ -1,8 +1,10 @@
-![Lucas Mota Fortes · Desenvolvimento web](./assets/capa-perfil.svg)
+![Lucas Mota Fortes · Desenvolvimento web full stack](./assets/capa-portfolio.svg)
 
 ## Sobre mim
 
-Sou estudante de desenvolvimento web e crio sites responsivos, aplicações web e painéis administrativos. Gosto de levar um projeto da interface à publicação.
+Sou estudante de Ciência da Computação e desenvolvo aplicações web full stack. Comecei com HTML e CSS e hoje uso React e TypeScript para montar interfaces e Node.js e Express para criar APIs e painéis administrativos.
+
+Nos meus projetos, gosto de acompanhar o caminho inteiro, da primeira tela à publicação. Já trabalhei em ferramentas para planejar compras, protótipos de gestão educacional e guias turísticos com mapas interativos.
 
 ## Projetos em destaque
 
@@ -25,7 +27,24 @@ Protótipo interativo de supermercado inteligente para planejar compras.
 ## Tecnologias
 
 ### Linguagens e marcação
-![HTML5](https://img.shields.io/badge/HTML5-182236?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-182236?style=flat-square&logo=css&logoColor=1572B6) ![JavaScript](https://img.shields.io/badge/JavaScript-182236?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-182236?style=flat-square&logo=typescript&logoColor=3178C6)
 
-### Bibliotecas, plataformas e ferramentas
-![React](https://img.shields.io/badge/React-182236?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-182236?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![Redis](https://img.shields.io/badge/Redis-182236?style=flat-square&logo=redis&logoColor=FF4438) ![Git](https://img.shields.io/badge/Git-182236?style=flat-square&logo=git&logoColor=F05032) ![Vercel](https://img.shields.io/badge/Vercel-182236?style=flat-square&logo=vercel&logoColor=FFFFFF)
+<p>
+<img src="./assets/tecnologias/html5.svg" alt="HTML5" width="104" height="80">
+<img src="./assets/tecnologias/css3.svg" alt="CSS3" width="104" height="80">
+<img src="./assets/tecnologias/javascript.svg" alt="JavaScript" width="104" height="80">
+<img src="./assets/tecnologias/typescript.svg" alt="TypeScript" width="104" height="80">
+<img src="./assets/tecnologias/java.svg" alt="Java" width="104" height="80">
+<img src="./assets/tecnologias/lua.svg" alt="Lua" width="104" height="80">
+</p>
+
+### Bibliotecas, bancos de dados e ferramentas
+
+<p>
+<img src="./assets/tecnologias/react.svg" alt="React" width="104" height="80">
+<img src="./assets/tecnologias/nodejs.svg" alt="Node.js" width="104" height="80">
+<img src="./assets/tecnologias/express.svg" alt="Express" width="104" height="80">
+<img src="./assets/tecnologias/mysql.svg" alt="MySQL" width="104" height="80">
+<img src="./assets/tecnologias/redis.svg" alt="Redis" width="104" height="80">
+<img src="./assets/tecnologias/git.svg" alt="Git" width="104" height="80">
+<img src="./assets/tecnologias/vercel.svg" alt="Vercel" width="104" height="80">
+</p>

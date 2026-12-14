@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="222" viewBox="0 0 960 222" role="img" aria-labelledby="title">
+  <title id="title">Lucas Mota Fortes — Desenvolvimento web full stack</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="960" y2="222" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0a0a0a"/>
+      <stop offset=".58" stop-color="#0e1118"/>
+      <stop offset="1" stop-color="#101c36"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="670" y1="38" x2="840" y2="191" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#203b6d"/>
+      <stop offset="1" stop-color="#10213e"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#60a5fa" stroke-opacity=".14"/>
+    </pattern>
+    <clipPath id="shape"><rect width="960" height="222" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#shape)">
+    <rect width="960" height="222" fill="url(#background)"/>
+    <path d="M669 0h291v222H558z" fill="url(#grid)"/>
+    <path d="M608 222 722 0m124 222L960 0" fill="none" stroke="#3b82f6" stroke-opacity=".25"/>
+    <rect x="717" y="35" width="148" height="132" rx="16" fill="#1e40af" fill-opacity=".18" stroke="#3b82f6" stroke-opacity=".34"/>
+    <rect x="696" y="57" width="148" height="132" rx="16" fill="url(#panel)" stroke="#3b82f6" stroke-width="1.5"/>
+    <text x="770" y="142" fill="#fff" font-size="52" font-weight="750" text-anchor="middle" font-family="Consolas, monospace">LM<tspan fill="#60a5fa">.</tspan></text>
+    <path d="M51 48h34" stroke="#3b82f6" stroke-width="3" stroke-linecap="round"/>
+    <text x="49" y="112" fill="#fff" font-size="52" font-weight="750" letter-spacing="-1.25" font-family="Segoe UI, Arial, sans-serif">Lucas <tspan fill="#3b82f6">Mota Fortes</tspan></text>
+    <text x="52" y="154" fill="#b0b0b0" font-size="21" font-family="Consolas, monospace">Desenvolvimento web full stack</text>
+  </g>
+  <rect x=".5" y=".5" width="959" height="221" rx="15.5" fill="none" stroke="#303b50"/>
+</svg>
