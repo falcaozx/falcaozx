@@ -1,19 +1,24 @@
 ![Lucas Mota Fortes · Desenvolvimento web](./assets/capa.svg)
 
-# Lucas Mota Fortes
+## Sobre mim
 
-Desenvolvo sites responsivos, vitrines digitais e painéis administrativos. Estudo desenvolvimento web e aplico o que aprendo em projetos que vão da interface à publicação.
+Sou estudante de desenvolvimento web e crio sites responsivos, aplicações web e painéis administrativos. Gosto de levar um projeto da interface à publicação.
 
-**[↗ Portfólio](https://portfoliolucasfortes.vercel.app/)**
+## Projetos em destaque
 
-## ✦ Projetos em destaque
+### [RIGEdu ↗](https://rigedu-icon-fix.vercel.app/)
+Protótipo web de gestão educacional.
 
-| Projeto | O que faz |
-| :--- | :--- |
-| **Meta Farma Centro** | Vitrine de ofertas com painel para atualizar promoções, imagens e dados da loja. [Ver site ↗](https://metafarmacentro.com.br/) |
-| **Aracaju Vibes** | Projeto em equipe para explorar atrações e eventos em Sergipe, com mapa interativo. [Ver site ↗](https://projeto-squad-27-aracaju-vibes.vercel.app/) · [Ver código ↗](https://github.com/falcaozx/Projeto-Squad-27---Aracaju-Vibes) |
-| **Zōi Restaurante** | Site de apresentação do restaurante. [Ver site ↗](https://zoirestaurantebylucasmotafortes.vercel.app/) |
+### [Aracaju Vibes ↗](https://projeto-squad-27-aracaju-vibes.vercel.app/)
+Projeto em equipe que reúne atrações e eventos de Aracaju e Sergipe em um guia com mapa interativo. [Ver código](https://github.com/falcaozx/Projeto-Squad-27---Aracaju-Vibes).
 
-## ⌘ Tecnologias
+### Supermarket by Lucas Mota Fortes
+Protótipo interativo de supermercado inteligente para planejar compras.
 
-`HTML` · `CSS` · `JavaScript` · `TypeScript` · `React` · `Node.js` · `Redis` · `Git` · `Vercel`
+## Tecnologias
+
+### Linguagens e marcação
+![HTML5](https://img.shields.io/badge/HTML5-182236?style=flat-square&logo=html5&logoColor=E34F26) ![CSS3](https://img.shields.io/badge/CSS3-182236?style=flat-square&logo=css&logoColor=1572B6) ![JavaScript](https://img.shields.io/badge/JavaScript-182236?style=flat-square&logo=javascript&logoColor=F7DF1E) ![TypeScript](https://img.shields.io/badge/TypeScript-182236?style=flat-square&logo=typescript&logoColor=3178C6)
+
+### Bibliotecas, plataformas e ferramentas
+![React](https://img.shields.io/badge/React-182236?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-182236?style=flat-square&logo=nodedotjs&logoColor=5FA04E) ![Redis](https://img.shields.io/badge/Redis-182236?style=flat-square&logo=redis&logoColor=FF4438) ![Git](https://img.shields.io/badge/Git-182236?style=flat-square&logo=git&logoColor=F05032) ![Vercel](https://img.shields.io/badge/Vercel-182236?style=flat-square&logo=vercel&logoColor=FFFFFF)
