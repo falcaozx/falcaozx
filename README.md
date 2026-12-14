@@ -1,4 +1,4 @@
-![Lucas Mota Fortes · Desenvolvimento web](./assets/capa.svg)
+![Lucas Mota Fortes · Desenvolvimento web](./assets/capa-perfil.svg)
 
 ## Sobre mim
 
@@ -6,13 +6,20 @@ Sou estudante de desenvolvimento web e crio sites responsivos, aplicações web 
 
 ## Projetos em destaque
 
-### [RIGEdu ↗](https://rigedu-icon-fix.vercel.app/)
+### RIGEdu
+
 Protótipo web de gestão educacional.
 
-### [Aracaju Vibes ↗](https://projeto-squad-27-aracaju-vibes.vercel.app/)
-Projeto em equipe que reúne atrações e eventos de Aracaju e Sergipe em um guia com mapa interativo. [Ver código](https://github.com/falcaozx/Projeto-Squad-27---Aracaju-Vibes).
+[Ver demo](https://rigedu-icon-fix.vercel.app/)
+
+### Aracaju Vibes
+
+Projeto em equipe que reúne atrações e eventos de Aracaju e Sergipe em um guia com mapa interativo.
+
+[Ver demo](https://projeto-squad-27-aracaju-vibes.vercel.app/) · [Ver código](https://github.com/falcaozx/Projeto-Squad-27---Aracaju-Vibes)
 
 ### Supermarket by Lucas Mota Fortes
+
 Protótipo interativo de supermercado inteligente para planejar compras.
 
 ## Tecnologias

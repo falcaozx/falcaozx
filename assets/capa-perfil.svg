@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="216" viewBox="0 0 960 216" role="img" aria-labelledby="title">
+  <title id="title">Lucas Mota Fortes — Desenvolvimento web</title>
+  <defs>
+    <clipPath id="cover"><rect width="960" height="216" rx="15"/></clipPath>
+    <linearGradient id="ribbon" x1="680" y1="180" x2="920" y2="65" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1a5c47"/>
+      <stop offset="1" stop-color="#91aa50"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#cover)">
+    <rect width="960" height="216" fill="#f3f3e9"/>
+    <rect x="616" width="344" height="216" fill="#e2e9d9"/>
+    <path d="M616 0v216M655 0v216M694 0v216M733 0v216M772 0v216M811 0v216M850 0v216M889 0v216M928 0v216M616 30h344m-344 39h344m-344 39h344m-344 39h344m-344 39h344" fill="none" stroke="#b4c5ac" stroke-opacity=".62"/>
+    <path d="M659 183C698 184 706 158 730 123S776 53 818 53C864 53 879 111 932 82" fill="none" stroke="url(#ribbon)" stroke-width="32" stroke-linecap="round"/>
+    <path d="M663 157C704 166 724 102 753 67C786 27 835 27 864 56" fill="none" stroke="#295f4a" stroke-width="1.5"/>
+    <path d="M730 193c28-18 33-42 58-66 39-38 75 44 142-7" fill="none" stroke="#295f4a" stroke-width="1.5"/>
+    <circle cx="753" cy="67" r="3" fill="#295f4a"/>
+    <circle cx="788" cy="127" r="3" fill="#295f4a"/>
+    <path d="M56 60h34" stroke="#507458" stroke-width="3" stroke-linecap="round"/>
+    <text x="53" y="114" fill="#172e26" font-size="49" font-weight="700" letter-spacing="-1.8" font-family="Segoe UI, Arial, sans-serif">Lucas Mota Fortes</text>
+    <text x="56" y="152" fill="#465e52" font-size="22" font-family="Segoe UI, Arial, sans-serif">Desenvolvimento web</text>
+  </g>
+  <rect x=".5" y=".5" width="959" height="215" rx="14.5" fill="none" stroke="#a9b9a2"/>
+</svg>
